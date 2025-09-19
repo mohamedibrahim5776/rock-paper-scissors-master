@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="assets/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/font awesome/all.min.css">
+  <link rel="stylesheet" href="assets/index.css">
+  
+  <title>Frontend Mentor | Rock, Paper, Scissors</title>
+  <!-- 
+    Rules
+
+    You Picked
+    The House Picked
+
+    You Win
+    You Lose
+
+    Play Again -->
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <img class="logo" src="assets/images/logo.svg" alt="">
+    <div class="score">
+      <h2>
+        Score
+      </h2>
+      <h1 class="numScore">0</h1>
+    </div>
+  </header>
+  <div class="step1">
+    <div class="span"></div>
+      <div class="image first">
+        <img class="paper" src="assets/images/icon-paper.svg" alt="">
+      </div>
+      <div class="image second">
+        <img class="scissors" src="assets/images/icon-scissors.svg" alt="">
+      </div>`
+      <div class="image third">
+      <img class="rock" src="assets/images/icon-rock.svg" alt="">
+    </div>
+  </div>
+  <div class="step2 none">
+      <div class="image first">
+        <img class="yourPicked" src="assets/images/icon-paper.svg" alt="">
+      </div>
+      <div class="image second">
+        <img class="housePicked" src="assets/images/icon-scissors.svg" alt="">
+      </div>
+      <h3>your picked</h3>
+      <h3>the house picked</h3>
+      <h1 class="recult lose none">you lose</h1>
+      <h1 class="recult draw none">draw</h1>
+      <h1 class="recult win none">you win</h1>
+      <div class="playAgain none">
+        <button type="button" class="btn btn-light">play again</button>
+      </div>
+  </div>
+  <div class="rules">rules</div>
+  <div class="rulesImg none">
+    <i class="fa-solid fa-square-xmark"></i>
+    <img src="assets/images/image-rules.svg" alt="">
+  </div>
+</div>
+<span class="wallpaper none"></span>
+
+  
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Mohamed Ibrahim</a>.
+  </div> -->
+  <script src="assets/bootstrap.min.js"></script>
+  <script src="assets/index.js"></script>
+</body>
+</html>
